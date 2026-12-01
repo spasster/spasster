@@ -2,12 +2,10 @@
 
 <img src="assets/banner.svg" alt="Danila Nelin — Junior DevOps / SRE · Fullstack" width="100%">
 
-<a href="https://github.com/spasster/Portfolio/blob/main/Nelin-Danila-DevOps-CV.pdf"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-PDF-3fb950?style=for-the-badge&labelColor=0d1117" alt="Резюме PDF"></a>
-<a href="https://github.com/spasster/Portfolio/blob/main/Nelin-Danila-DevOps-CV-EN.pdf"><img src="https://img.shields.io/badge/CV-EN-3fb950?style=for-the-badge&labelColor=0d1117" alt="CV EN"></a>
-<a href="https://t.me/spaster"><img src="https://img.shields.io/badge/Telegram-@spaster-58a6ff?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>
+<a href="https://github.com/spasster/Portfolio/blob/main/Nelin-Danila-DevOps-CV-EN.pdf"><img src="https://img.shields.io/badge/CV-EN-3fb950?style=for-the-badge&labelColor=0d1117" alt="CV (English)"></a>
 <a href="https://sol-meme.com"><img src="https://img.shields.io/badge/Live-sol--meme.com-58a6ff?style=for-the-badge&labelColor=0d1117" alt="sol-meme.com"></a>
 
-<sub>nelindanila7@gmail.com · Moscow, hybrid or remote · English B2 · <a href="https://github.com/spasster/Portfolio">на русском →</a></sub>
+<sub>Moscow, hybrid or remote · English B2 · <a href="https://github.com/spasster/Portfolio">Portfolio and project write-ups</a></sub>
 
 <br><br>
 
@@ -23,6 +21,11 @@
   <a href="https://github.com/spasster/lotty-ab-platform"><img src="assets/card-lotty.svg" alt="Lotty" width="49%"></a>
   <a href="https://t.me/polyxcopy_bot"><img src="assets/card-polyx.svg" alt="PolyX" width="49%"></a>
 </p>
+
+- [SolMeme / SolPump](https://sol-meme.com): Solana token launchpad and price bets. Solo, about a year in production.
+- [MTC SRE](https://github.com/spasster/MTC-SRE): observability and self-healing on k3s. 2nd place at "Telecom of the Future 2026", tech lead of a team of 4.
+- [Lotty](https://github.com/spasster/lotty-ab-platform): A/B testing platform with auto-stop. PROD 2026 finals, backend and infrastructure.
+- [PolyX](https://t.me/polyxcopy_bot): Polymarket copy-trading bot, in production since May 2026.
 
 ## Stack
 
