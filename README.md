@@ -4,8 +4,9 @@
 
 <a href="https://github.com/spasster/Portfolio/blob/main/Nelin-Danila-DevOps-CV-EN.pdf"><img src="https://img.shields.io/badge/CV-EN-3fb950?style=for-the-badge&labelColor=0d1117" alt="CV (English)"></a>
 <a href="https://sol-meme.com"><img src="https://img.shields.io/badge/Live-sol--meme.com-58a6ff?style=for-the-badge&labelColor=0d1117" alt="sol-meme.com"></a>
+<a href="https://t.me/spaster"><img src="https://img.shields.io/badge/Telegram-@spaster-58a6ff?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>
 
-<sub>Moscow, hybrid or remote · English B2 · <a href="https://github.com/spasster/Portfolio">Portfolio and project write-ups</a></sub>
+<sub>nelindanila7@gmail.com · Moscow, hybrid or remote · English B2 · <a href="https://github.com/spasster/Portfolio">Portfolio and project write-ups</a></sub>
 
 <br><br>
 
